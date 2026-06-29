@@ -17,9 +17,6 @@ env/
 # Jupyter Notebook
 .ipynb_checkpoints/
 
-# Output Files
-outputs/
-
 # OS Files
 .DS_Store
 Thumbs.db

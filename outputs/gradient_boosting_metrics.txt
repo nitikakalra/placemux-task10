@@ -1,0 +1,42 @@
+GRADIENT BOOSTING
+
+Best Parameters
+{'classifier__learning_rate': 0.1, 'classifier__max_depth': 3, 'classifier__n_estimators': 150}
+
+Validation Metrics
+Accuracy: 0.8358
+Precision: 0.8750
+Recall: 0.6731
+F1 Score: 0.7609
+
+[[77  5]
+ [17 35]]
+
+              precision    recall  f1-score   support
+
+           0       0.82      0.94      0.88        82
+           1       0.88      0.67      0.76        52
+
+    accuracy                           0.84       134
+   macro avg       0.85      0.81      0.82       134
+weighted avg       0.84      0.84      0.83       134
+
+============================================================
+
+Test Metrics
+Accuracy: 0.7910
+Precision: 0.7805
+Recall: 0.6275
+F1 Score: 0.6957
+
+[[74  9]
+ [19 32]]
+
+              precision    recall  f1-score   support
+
+           0       0.80      0.89      0.84        83
+           1       0.78      0.63      0.70        51
+
+    accuracy                           0.79       134
+   macro avg       0.79      0.76      0.77       134
+weighted avg       0.79      0.79      0.79       134

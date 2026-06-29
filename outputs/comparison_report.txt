@@ -1,0 +1,49 @@
+======================================================================
+MODEL COMPARISON REPORT
+======================================================================
+
+Validation Performance
+----------------------------------------------------------------------
+Accuracy
+  Logistic Regression : 0.8060
+  Gradient Boosting   : 0.8358
+
+Precision
+  Logistic Regression : 0.7500
+  Gradient Boosting   : 0.8750
+
+Recall
+  Logistic Regression : 0.7500
+  Gradient Boosting   : 0.6731
+
+F1 Score
+  Logistic Regression : 0.7500
+  Gradient Boosting   : 0.7609
+
+======================================================================
+Test Performance
+======================================================================
+
+Accuracy
+  Logistic Regression : 0.7388
+  Gradient Boosting   : 0.7910
+
+Precision
+  Logistic Regression : 0.6538
+  Gradient Boosting   : 0.7805
+
+Recall
+  Logistic Regression : 0.6667
+  Gradient Boosting   : 0.6275
+
+F1 Score
+  Logistic Regression : 0.6602
+  Gradient Boosting   : 0.6957
+
+======================================================================
+Conclusion
+======================================================================
+
+Gradient Boosting improved test accuracy by 5.22% compared to Logistic Regression.
+
+The additional model complexity is justified because the Gradient Boosting model captures non-linear relationships while maintaining good generalisation on unseen data.
